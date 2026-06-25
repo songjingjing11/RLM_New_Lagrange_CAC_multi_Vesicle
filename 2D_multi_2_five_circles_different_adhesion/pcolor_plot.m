@@ -17,8 +17,8 @@ clc;
 % figdir  = [dirname,'/',dirname];
 
 % dirname = 'ex19_Vesicles_BDF_data_five_circles_diff_multi_2';
-% dirname = 'ex19_Vesicles_BDF_data_500_five_circles_diff_multi_2';
-dirname = 'ex19_Vesicles_BDF_data_0_five_circles_diff_multi_2';
+dirname = 'ex19_Vesicles_BDF_data_500_five_circles_diff_multi_2';
+% dirname = 'ex19_Vesicles_BDF_data_0_five_circles_diff_multi_2';
 
 
 datadir = [dirname,'/data'];
@@ -48,7 +48,8 @@ Kpy = 2*Ny - 1;
 
 figure(5)
 % for t= 0:0.4:20
-for t= [0 3.6 6 8 20 ]
+% for t= [0 3.6 6 8 20 ]
+for t= [0 0.8 1.6 3.6 20 ]
 % for t = 3.6
     t
     ssp_a = [datadir '/phi_a_t=' num2str(t) '.txt'];
@@ -96,7 +97,7 @@ end
     figname = ['C:\Users\Administrator\Desktop\figure_vesicle_03_multi_vesicles\2D_multi_2_five_diff_0_circles_phi_t=' num2str(t) '.png'];
     % figname = ['C:\Users\Administrator\Desktop\figure_vesicle_03_multi_vesicles\2D_multi_2_five_diff_circles_phi_t=' num2str(t) '.png'];
     % figname = ['C:\Users\Administrator\Desktop\figure_vesicle_03_multi_vesicles\2D_multi_2_five_diff_500_circles_phi_t=' num2str(t) '.png'];
-    print(figname,'-dpng', '-r300')
+    % print(figname,'-dpng', '-r300')
 end
 
 

@@ -10,7 +10,7 @@ close all;
     sch2 = '_bdf2';
 
     % sch3 = 'MSAV';
-    sch3 = 'CSAV';
+    sch3 = 'RLM';
 
 %     sch4 = '_1st'; 
     sch4 = '_bdf2';
@@ -91,4 +91,4 @@ set(findobj('FontSize',10),'FontSize',figure_FontSize); %这4句是将字体大�
 legend('MSAV-BDF','CSAV-BDF','Fontsize',20,'interpreter','latex','box','off');
 
 figname2 = ['C:\Users\Administrator\Desktop\figure_vesicle_03_multi_vesicles\','3deight_globes_surface','.png'];
-print(figname2,'-dpng', '-r300')
+% print(figname2,'-dpng', '-r300')

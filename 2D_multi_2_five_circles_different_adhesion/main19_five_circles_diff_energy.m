@@ -16,21 +16,21 @@ domain.top    = 2*pi;
 % Parameters
 para.M_a = 0.1;
 para.M_b = 0.1;
-% para.C_ab = 0;
-% para.C_ba = 0;
+para.C_ab = 0;
+para.C_ba = 0;
 % para.C_ab = 200;
 % para.C_ba = 200;
-para.C_ab = 500;
-para.C_ba = 500;
+% para.C_ab = 500;
+% para.C_ba = 500;
 para.epsilon = 0.06;
 para.alpha = 1e-12;
 para.S1 = 10;
 para.S2 = 10;
 para.S3 = 2;
 
-% para.name = 'ex19_Vesicles_BDF_data_0_five_circles_diff_multi_2';
+para.name = 'ex19_Vesicles_BDF_data_0_five_circles_diff_multi_2';
 % para.name = 'ex19_Vesicles_BDF_data_five_circles_diff_multi_2';
-para.name = 'ex19_Vesicles_BDF_data_500_five_circles_diff_multi_2';
+% para.name = 'ex19_Vesicles_BDF_data_500_five_circles_diff_multi_2';
 
 PDE = 'data2';
 

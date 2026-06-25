@@ -48,9 +48,9 @@ z  = domain.zleft + hz*(0:Nz-1);
 % Y = load([datadir, '/Y.txt']);
 
 figure(1)
-% for t= [0 0.48 1.28 2.88 4 ]
+for t= [0 1.28 2.88 4 ]
 % for t = 0:0.08:8
-    for t=0.16
+    % for t=0.16
     t
 
     figure(1)

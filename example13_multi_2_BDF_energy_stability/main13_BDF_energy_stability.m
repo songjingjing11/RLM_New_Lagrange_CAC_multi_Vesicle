@@ -63,15 +63,15 @@ option.tol = 1e-14;
 option.tolit = 1e-11;
 option.maxit = 2000;
 
-%% Run:
-delete *.mat
-if ~isfield(pde,'exactphi') || ~isfield(pde,'rhsf')
-    for k = 1:maxIt
-        dt = dt_array(k);
-        time = struct('T',T,'t0',t0,'dt',dt,'tsave',tsave);
-        multi_2_CAC_Vesicles_LGA_2D_BDF_RLM_LM(pde,domain,Nx,Ny,time,option);
-    end
-end
+% %% Run:
+% delete *.mat
+% if ~isfield(pde,'exactphi') || ~isfield(pde,'rhsf')
+%     for k = 1:maxIt
+%         dt = dt_array(k);
+%         time = struct('T',T,'t0',t0,'dt',dt,'tsave',tsave);
+%         multi_2_CAC_Vesicles_LGA_2D_BDF_RLM_LM(pde,domain,Nx,Ny,time,option);
+%     end
+% end
 
 %% Original energy
 figure;

@@ -5,8 +5,8 @@ close all;
 clear; clc;
 
 % add path
-% addpath('../','-begin');
-addpath('F:\matlab\matlab_FFT\FFT\multi_CAC_Vesicle_CSAV_ok\Multi_CAC_Vesicle_CSAV_LM_ok');
+addpath('../','-begin');
+% addpath('F:\matlab\matlab_FFT\FFT\multi_CAC_Vesicle_CSAV_ok\Multi_CAC_Vesicle_CSAV_LM_ok');
 
 % Space: Domain and N
 domain.xleft   = 0;
@@ -16,8 +16,8 @@ domain.yright  = 2*pi;
 domain.zleft   = 0;
 domain.zright  = 2*pi;
 
-% scheme1 = 'MSAV';
-scheme1 = 'CSAV';
+scheme1 = 'MSAV';
+% scheme1 = 'RLM';
 
 % scheme2 = '_1st';   % First-order scheme
 scheme2 = '_bdf2';  % Second-order BDF scheme
@@ -97,9 +97,9 @@ if 1 == strcmp(scheme,'MSAV_1st')
     solver_fun = @multi_2_CAC_Vesicle_3D_First_order_MSAV;
 elseif 1 == strcmp(scheme,'MSAV_bdf2')
     solver_fun = @multi_2_CAC_Vesicle_3D_BDF_MSAV;
-elseif 1 == strcmp(scheme,'CSAV_1st')
+elseif 1 == strcmp(scheme,'RLM_1st')
     solver_fun = @multi_2_CAC_Vesicles_3D_First_order_RLM_LM;
-elseif 1 == strcmp(scheme,'CSAV_bdf2')
+elseif 1 == strcmp(scheme,'RLM_bdf2')
     solver_fun = @multi_2_CAC_Vesicles_3D_BDF_RLM_LM;
 end
 

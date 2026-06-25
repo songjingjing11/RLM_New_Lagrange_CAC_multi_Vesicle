@@ -45,8 +45,8 @@ Kpy = 2*Ny - 1;
 [X, Y] = ndgrid(wx(nodex), wy(nodey));
 
 figure(5)
-for t= 0:0.6:30
-% for t= [0 1.8 15.6 22.8 30 ]
+% for t= 0:0.6:30
+for t= [0 1.8 15.6 22.8 30 ]
 % for t = 0
     t
     ssp_a = [datadir '/phi_a_t=' num2str(t) '.txt'];
